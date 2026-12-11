@@ -85,7 +85,8 @@
         "- Refined the White Flag Next Lap prediction in multiclass races. It now considers whether the overall leader is likely to pass you before the line when that could change which lap you get the white flag.",
         "- The Slow Car Alert now uses Mission Control’s own slow-car detection and distance data, so it works with iRacing Extra Properties disabled.",
         "- The gridding indicator now works in more race formats and disappears as soon as you get into the car.",
-        "- Added support for full-course yellows (FCY)."
+        "- Added support for full-course yellows (FCY).",
+        "- Updated the slow car alert to match the visuals of the other dashboards"
       ]
     }
   ]

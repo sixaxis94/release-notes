@@ -1,6 +1,39 @@
 {
   "items": [
     {
+  "product": "commandspec",
+  "version": "2.1.5",
+  "blocks": [
+    {
+      "type": "notes",
+      "content": [
+        "- Once race results are official, the standings table now shows each driver’s gap to their class leader.",
+        "- Fixed reversed colors for estimated iRating changes. Gains now appear in green and losses in red.",
+        "- Relative and Orbital Tracker now show your position as soon as you join a session, even before you get into the car.",
+        "- Improved lap time estimates for each car class.",
+        "- Fixed an issue where car class colors displayed incorrectly on the Track Map.",
+        "- Improved pit service estimates for refueling and partial tire changes.",
+        "- Made minor layout adjustments."
+      ]
+    }
+  ]
+},
+    {
+  "product": "drivespec",
+  "version": "4.1.1",
+  "blocks": [
+    {
+      "type": "notes",
+      "content": [
+        "- The Layout B secondary widget selector now lists only compatible widgets.",
+        "- Improved pit service estimates for refueling and partial tire changes.",
+        "- Fixed an issue where car class colors displayed incorrectly on the Track Map."
+      ]
+    }
+  ]
+},
+
+    {
   "product": "drivespec",
   "version": "4.1.0",
   "blocks": [

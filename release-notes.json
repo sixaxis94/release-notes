@@ -1,6 +1,61 @@
 {
   "items": [
     {
+  "product": "drivespec",
+  "version": "4.1.2",
+  "blocks": [
+    {
+      "type": "notes",
+      "content": [
+        "-! New feature: Reference lap comparison!",
+        "-- Pro users can now compare their pedal telemetry against a reference lap in real time.",
+        "-- Scroll down the plugin’s home page, click \"Add Reference Lap\" and select a .blap or .olap file. For now, you’ll find the “Add Reference Lap” button on the plugin’s home page, but it’ll likely move in a future update.",
+        "-- Make sure at least one of your pages is configured to display the Telemetry widget.",
+        "- The Pit Service workspace widget is now available to Lite users. Use the Dash Page Configurator to add it to your dashboard.",
+        "- Added a normalized session type property for consistent detection of Practice, Qualifying and Race sessions."
+      ]
+    },
+    {
+      "type": "image",
+      "src": [
+        "images/ds_4.1.2.png"
+      ]
+    }
+  ]
+},
+{
+  "product": "commandspec",
+  "version": "2.1.6",
+  "blocks": [
+    {
+      "type": "notes",
+      "content": [
+        "-! New feature: Compact layout!",
+        "-- Command Spec now comes in a compact layout optimized for iPads and other tablets with similar aspect ratios (16:10).",
+        "-- If you’re running Command Spec from SimHub’s Devices tab (recommended), you can choose between the default and compact layouts there, as shown in the screenshot.",
+        "-- To fit the narrower screen, some widgets are smaller and show a little less detail. A few leaderboard columns also show only the information most relevant to the current session.",
+        "-- The default layout remains unchanged and is available for 16:9 screens.",
+        "- Fixed an issue where driver markers could display incorrect positions, labels or colors when split or overall standings were active. Field Spread now consistently represents your class regardless of the standings configuration.",
+        "- Fixed a missing wrench icon in the Tires/Systems widget in Slot B.",
+        "- Dashboards now seamlessly adapt to membership changes.",
+        "- Fixed a minor inconsistency in how the projected lap value was displayed in the Pro and Lite versions of the Fuel widget.",
+        "- Improved standings column spacing, driver name truncation and session-specific lap timing layouts.",
+        "- Improved Field Spread to support variable display widths.",
+        "- Reworked the Driver Roster to accommodate narrower dashboard layouts.",
+        "- Corrected name masking in the Driver Roster when team names are enabled or disabled.",
+        "- Made minor visual updates to the class details widget in the Driver Roster.",
+        "- Added a normalized session type property for consistent detection of Practice, Qualifying and Race sessions."
+      ]
+    },
+    {
+      "type": "image",
+      "src": [
+        "images/cs_2.1.6.png"
+      ]
+    }
+  ]
+},
+    {
   "product": "commandspec",
   "version": "2.1.5",
   "blocks": [
